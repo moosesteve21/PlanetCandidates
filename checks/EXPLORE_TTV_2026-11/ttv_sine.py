@@ -56,7 +56,7 @@ def main():
     E = np.array([int(r["epoch"]) for r in rows], float); t = np.array([float(r["t_mid"]) for r in rows])
     e = np.array([max(float(r["err_min"]), 1.0) for r in rows]) / 1440
     sec = [int(r["sector"]) for r in rows]
-    n = len(t); dof = n - 4
+    n = len(t); dof = n - 5                                       # T0, P, two sinusoid terms and the scanned super-period
     grid = np.linspace(a.pmin, a.pmax, 20000)
     scan = []
     for Ps in grid:

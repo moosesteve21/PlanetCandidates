@@ -75,7 +75,8 @@ dip in each window. In a multi-planet system, or where systematics are strong, a
 this planet locks onto another dip, hundreds of hours from the prediction. So a transit is kept only if its depth
 is 0.5-2 times the ExoFOP depth and it lies within 24 h of the prediction, wider than every published TTV here except
 TOI-4504's. For TOI-4504 and TOI-2525.01 the 24 h limit is replaced by removing single outliers (see the note in the
-table). A straight-line ephemeris is then refitted, and **A** is half the peak-to-peak range of the per-sector mean O−C.
+table). Summary files in `extended/`: `robust_summary_maxoc24h.csv` (the 24 h limit; most rows below) and
+`robust_summary.csv` (no 24 h limit; TOI-2525.01 and TOI-4504.01 only). A straight-line ephemeris is then refitted, and **A** is half the peak-to-peak range of the per-sector mean O−C.
 
 | TOI | Status | A here | A in report | Notes |
 |---|---|---|---|---|
@@ -103,16 +104,20 @@ error. TOI-6293.01 needs more sectors.
 
 Siegfried asked whether a preliminary model of the TTV cycle could be fitted. [`ttv_sine.py`](ttv_sine.py) fits a
 linear ephemeris plus one sinusoid to the 10 kept transit times (sectors 17, 18, 24, 57, 58, 77 and 78, spanning
-1,670 d), scanning the super-period from 60 to 3,000 d. The timing errors are scaled by ×1.97, so the best fit has a
+1,670 d), scanning the super-period from 60 to 3,000 d. The timing errors are scaled by ×2.16, so the best fit has a
 reduced χ² of 1.
 
 | | |
 |---|---|
-| Best super-period | 1,322 d (3.6 yr); accepted range 1,281–1,391 d (scaled Δχ² < 4) |
+| Best super-period | 1,322 d (3.6 yr); accepted range 1,278–1,399 d (scaled Δχ² < 4) |
 | TTV amplitude | ±11.2 h (11.1–11.2 h over the accepted range) |
 | Mean period, T0 | 12.006054 d, 2864.52994 BTJD |
-| χ² | 23.3 for 6 dof, against 104,607 for a straight line (8 dof) |
+| χ² | 23.3 for 5 dof, against 104,607 for a straight line (8 dof) |
 | Shorter super-periods | none fits anywhere in 60–1,200 d |
+
+**Correction (2026-12-02).** The first version counted 6 degrees of freedom; the super-period is also fitted, so
+there are 5. The error scale rises from ×1.97 to ×2.16, the accepted range widens from 1,281–1,391 d to 1,278–1,399 d,
+and the 2σ windows widen by about 10%. The best-fit model and predicted times are unchanged.
 
 ![TOI-3958.01 sinusoid model](extended/TOI3958.01_sine_fit.png)
 
@@ -121,12 +126,12 @@ from 7 h early to 9 h late against the mean ephemeris. A sample (BTJD = BJD_TDB 
 
 | Epoch | Linear ephemeris (BTJD) | Model (BTJD) | Model − linear | Date (UTC) | 2σ window |
 |---|---|---|---|---|---|
-| 129 | 4413.311 | 4413.005 | −7.3 h | 2027-01-07 12:07 | 5.1 h |
-| 134 | 4473.341 | 4473.147 | −4.7 h | 2027-03-08 15:31 | 5.3 h |
-| 139 | 4533.372 | 4533.304 | −1.6 h | 2027-05-07 19:17 | 5.1 h |
-| 144 | 4593.402 | 4593.468 | +1.6 h | 2027-07-06 23:13 | 4.9 h |
-| 149 | 4653.432 | 4653.625 | +4.6 h | 2027-09-05 03:00 | 4.0 h |
-| 154 | 4713.462 | 4713.767 | +7.3 h | 2027-11-04 06:24 | 2.4 h |
+| 129 | 4413.311 | 4413.005 | −7.3 h | 2027-01-07 12:07 | 5.8 h |
+| 134 | 4473.341 | 4473.147 | −4.7 h | 2027-03-08 15:31 | 5.9 h |
+| 139 | 4533.372 | 4533.304 | −1.6 h | 2027-05-07 19:17 | 5.7 h |
+| 144 | 4593.402 | 4593.468 | +1.6 h | 2027-07-06 23:13 | 5.4 h |
+| 149 | 4653.432 | 4653.625 | +4.6 h | 2027-09-05 03:00 | 4.4 h |
+| 154 | 4713.462 | 4713.767 | +7.3 h | 2027-11-04 06:24 | 2.7 h |
 
 **Caveats.** The data cover about 1.3 cycles in four groups of sectors, and a single sinusoid is the simplest shape a
 TTV can take. The windows hold only if that shape is right, so they are a lower limit on the true uncertainty.
