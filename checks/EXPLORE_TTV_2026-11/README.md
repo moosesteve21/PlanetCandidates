@@ -75,7 +75,8 @@ dip in each window. In a multi-planet system, or where systematics are strong, a
 this planet locks onto another dip, hundreds of hours from the prediction. So a transit is kept only if its depth
 is 0.5-2 times the ExoFOP depth and it lies within 24 h of the prediction, wider than every published TTV here except
 TOI-4504's. For TOI-4504 and TOI-2525.01 the 24 h limit is replaced by removing single outliers (see the note in the
-table). A straight-line ephemeris is then refitted, and **A** is half the peak-to-peak range of the per-sector mean O−C.
+table). Summary files in `extended/`: `robust_summary_maxoc24h.csv` (the 24 h limit; most rows below) and
+`robust_summary.csv` (no 24 h limit; TOI-2525.01 and TOI-4504.01 only). A straight-line ephemeris is then refitted, and **A** is half the peak-to-peak range of the per-sector mean O−C.
 
 | TOI | Status | A here | A in report | Notes |
 |---|---|---|---|---|
