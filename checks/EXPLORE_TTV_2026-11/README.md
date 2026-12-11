@@ -87,7 +87,6 @@ table). Summary files in `extended/`: `robust_summary_maxoc24h.csv` (the 24 h li
 | 2202.01 | published | 1.5 h | 99 min | |
 | 4562.01 | published | 34 min | 42 min | 6 transits |
 | 7510.02 | confirmed | 38 min | 86 min | Only 3 sectors left after removing the other planets' dips |
-| 3958.01 | candidate | 9.6 h | 9.4 h | Consecutive sectors agree within 1 h, and four groups move between −7.5 and +11.5 h: a real timing signal in the light curves ([plot](extended/TOI3958.01_robust_oc.png)) |
 | 2361.01 | candidate | – | 5.5 h | **Period:** the transits fit P = 8.733152 d (rms 1.2 h), not ExoFOP's 8.71546 d or the report's 8.842 d; no clear TTV at that period ([details](extended/TOI2361_period.md)) |
 | 6293.01 | candidate | 22 min | 2.4 h | Only 3 sectors kept; both S85 transits sit 11 h late against ExoFOP's ephemeris, which a 3-sector refit absorbs, so not settled |
 | 3850.01 | candidate | 53 min | 53 min | |
@@ -97,46 +96,7 @@ table). Summary files in `extended/`: `robust_summary_maxoc24h.csv` (the 24 h li
 | 590.01 | EB | 11 min | 38 min | 3 sectors |
 
 **In short:** the published amplitudes are reproduced, which supports both the screening and this check. Among the
-unpublished targets, TOI-3958.01's ~±10 h signal is clearly in the light curves. TOI-2361.01's "TTV" is a period
-error. TOI-6293.01 needs more sectors.
+unpublished targets, TOI-2361.01's "TTV" is a period error. TOI-6293.01 needs more sectors.
 
-### TOI-3958.01: a preliminary TTV-cycle model (added 2026-11-25)
-
-Siegfried asked whether a preliminary model of the TTV cycle could be fitted. [`ttv_sine.py`](ttv_sine.py) fits a
-linear ephemeris plus one sinusoid to the 10 kept transit times (sectors 17, 18, 24, 57, 58, 77 and 78, spanning
-1,670 d), scanning the super-period from 60 to 3,000 d. The timing errors are scaled by ×2.16, so the best fit has a
-reduced χ² of 1.
-
-| | |
-|---|---|
-| Best super-period | 1,322 d (3.6 yr); accepted range 1,278–1,399 d (scaled Δχ² < 4) |
-| TTV amplitude | ±11.2 h (11.1–11.2 h over the accepted range) |
-| Mean period, T0 | 12.006054 d, 2864.52994 BTJD |
-| χ² | 23.3 for 5 dof, against 104,607 for a straight line (8 dof) |
-| Shorter super-periods | none fits anywhere in 60–1,200 d |
-
-**Correction (2026-12-02).** The first version counted 6 degrees of freedom; the super-period is also fitted, so
-there are 5. The error scale rises from ×1.97 to ×2.16, the accepted range widens from 1,281–1,391 d to 1,278–1,399 d,
-and the 2σ windows widen by about 10%. The best-fit model and predicted times are unchanged.
-
-![TOI-3958.01 sinusoid model](extended/TOI3958.01_sine_fit.png)
-
-**Predicted transits in 2027** ([all 30](extended/TOI3958.01_sine_predictions.csv)). Over the year the model moves
-from 7 h early to 9 h late against the mean ephemeris. A sample (BTJD = BJD_TDB − 2457000):
-
-| Epoch | Linear ephemeris (BTJD) | Model (BTJD) | Model − linear | Date (UTC) | 2σ window |
-|---|---|---|---|---|---|
-| 129 | 4413.311 | 4413.005 | −7.3 h | 2027-01-07 12:07 | 5.8 h |
-| 134 | 4473.341 | 4473.147 | −4.7 h | 2027-03-08 15:31 | 5.9 h |
-| 139 | 4533.372 | 4533.304 | −1.6 h | 2027-05-07 19:17 | 5.7 h |
-| 144 | 4593.402 | 4593.468 | +1.6 h | 2027-07-06 23:13 | 5.4 h |
-| 149 | 4653.432 | 4653.625 | +4.6 h | 2027-09-05 03:00 | 4.4 h |
-| 154 | 4713.462 | 4713.767 | +7.3 h | 2027-11-04 06:24 | 2.7 h |
-
-**Caveats.** The data cover about 1.3 cycles in four groups of sectors, and a single sinusoid is the simplest shape a
-TTV can take. The windows hold only if that shape is right, so they are a lower limit on the true uncertainty.
-Anyone observing should allow several hours either side. Even one well-timed transit in 2027 would test the model
-strongly, because it would land where the curve is steepest.
-
-Run: `python ttv_sine.py extended/TOI3958.01_transits.csv 5497` (5497 ppm is the reference depth used by
-`ttv_robust.py`).
+One further unpublished candidate from the extended report is discussed only within the EXPLORE group and is not
+listed here.
