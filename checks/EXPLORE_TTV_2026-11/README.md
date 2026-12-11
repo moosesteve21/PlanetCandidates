@@ -97,3 +97,6 @@ table). Summary files in `extended/`: `robust_summary_maxoc24h.csv` (the 24 h li
 
 **In short:** the published amplitudes are reproduced, which supports both the screening and this check. Among the
 unpublished targets, TOI-2361.01's "TTV" is a period error. TOI-6293.01 needs more sectors.
+
+One further unpublished candidate from the extended report is discussed only within the EXPLORE group and is not
+listed here.
