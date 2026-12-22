@@ -30,3 +30,9 @@ candidate was found by that date. This file's git history on GitHub dates each l
 | 2026-10-16 | 2026-10-15 (b038) | a transit signal on an active K dwarf | `4dd23d7211d08e9c6aac436017fd753568db6c735b57f537daea2a0702c4431d` | not yet revealed |
 | 2026-10-16 | 2026-10-15 (b038) | a weak transit signal on a K dwarf | `b70d8f509200784ac4c81a9635b178f50ebab7f61e10fb981e39644e407ddaa5` | not yet revealed |
 | 2026-10-16 | 2026-10-15 (b039) | an ultra-short-period transit signal on a K dwarf | `264fab8b76b08d2fc8d441da4739ba1ba4f67d544dd940649b6cd249e5508e85` | not yet revealed |
+| 2026-12-22 | 2026-11-15 (s5-015) | a short-period transit signal on an M dwarf | `8bbf855e20a9c68503b16be2fbd5e78699a8ac176e593336c6062d0a7a2c71c1` | not yet revealed |
+| 2026-12-22 | 2026-11-18 (s5-024) | a long-period transit signal on an M dwarf | `7505ecdf73d499b405a8f025464aceb98cc724c6717d7e89fe9e15ef68799a09` | not yet revealed |
+| 2026-12-22 | 2026-11-21 (s5-036) | a transit signal on an M dwarf | `dd0a8c586920b4af88e5904dff4a0819efe99f03f547f5ba4545a7f9d66eda75` | not yet revealed |
+| 2026-12-22 | 2026-11-22 (s5-039) | a transit signal on an M dwarf | `182cb5358d4dd57a7d3b608f83dd5f375bf78e66e70d056f7dfa38067307a1f2` | not yet revealed |
+| 2026-12-22 | 2026-11-25 (s5-051) | a shallow transit signal on an M dwarf | `d2b7391892f8494cc02cfca5fce4a60e5433b21f8086071dabd4c01326f5a9c3` | not yet revealed |
+| 2026-12-22 | 2026-11-25 (s5-051) | a weak long-period transit signal on an M dwarf | `cee1a4c8b66c715a30b08d13de5af8e3ff67e889298accbbbbecd01b90fce025` | not yet revealed |
