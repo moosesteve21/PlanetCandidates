@@ -1,8 +1,18 @@
 # Variable stars from the KESTREL search (research-note material)
 
-Online material for a research note in preparation for the Research Notes of the AAS (RNAAS), *Five New Eclipsing
-Binaries and Revised Periods for 34 Catalogued Variables from the KESTREL TESS Transit Search* (Steve Price,
+Online material for a research note in preparation for the Research Notes of the AAS (RNAAS), *Four New Eclipsing
+Binaries and Revised Periods for 33 Catalogued Variables from the KESTREL TESS Transit Search* (Steve Price,
 ORCID [0009-0004-6010-3869](https://orcid.org/0009-0004-6010-3869)). **Status: draft, not yet submitted.**
+
+**Corrections, 2026-12-23** (a new version of this page follows with the next draft of the note):
+
+- **TIC 415559924 (NSVS 9731467) removed.** The period in VSX, 1.5177 d, is right. We had doubled it to 3.0358 d because
+  the deep eclipses looked equal, but the fold at 3.0358 d shows the shallow secondary eclipses at phases 0.25 and 0.75.
+  The orbit in Gaia DR4 (1.51791 d) confirms the shorter period.
+- **TIC 100778380 removed.** It is not new: it is ASASSN-V J055343.32-320509.0 in the ASAS-SN catalogue of variable stars
+  (type EA, 0.91733 d), though not in VSX.
+- **The Min I epochs of the eclipsing binaries below are a few minutes off** (up to 11 min, TIC 207012283): they refer
+  to the starting epoch of the search, not to the middle of the eclipse. The periods and depths are not affected.
 
 The KESTREL transit search of about 17,900 TESS K and M dwarfs finds many variable stars, which it rejects as
 planet candidates. These are the ones missing from the AAVSO International Variable Star Index (VSX), or listed
@@ -33,14 +43,13 @@ The full table, with coordinates, Gaia DR3 IDs and G magnitudes, is [eb_note_tab
 Each star's folder holds the fold (`fold.png`, `fold.json`) or periodogram and folds (`period.png`, `period.json`),
 and the depth map (`depth_map.png`, `depth_map.txt`).
 
-### New eclipsing binaries (5)
+### New eclipsing binaries (4)
 
 | Star | P (d) | Min I (BJD_TDB) | Min I / Min II (mag) | Phase Min II | Type | VSX entry now | Files |
 |---|---|---|---|---|---|---|---|
 | TIC 150693986 | 2.9099671(18) | 2460205.59505(22) | 0.0348 / 0.0058 | 0.500 | EA | none | [TIC150693986](TIC150693986/) |
 | TIC 342671380 | 64.39157(10) | 2460736.638(12) | 0.336 / 0.195 | 0.317 | EA | none | [TIC342671380](TIC342671380/) |
 | TIC 97456896 | 2.8823489(14) | 2459968.19173(40) | 0.154 / 0.0728 | 0.499 | EA | none | [TIC97456896](TIC97456896/) |
-| TIC 100778380 | 0.91732230(39) | 2459861.61926(44) | 0.139 / 0.0419 | 0.500 | EA | none | [TIC100778380](TIC100778380/) |
 | TIC 240121931 | 5.1903122(45) | 2459569.40293(39) | – | 0.496 | EA | none | [TIC240121931](TIC240121931/) |
 
 ### Eclipses in an unresolved system (source not identified) (1)
@@ -49,13 +58,12 @@ and the depth map (`depth_map.png`, `depth_map.txt`).
 |---|---|---|---|---|---|---|---|
 | TIC 287318353 | 0.16667160(48) | 2459746.2966(15) | 0.0035 / 0.0035 | 0.500 | E: | none | [TIC287318353](TIC287318353/) |
 
-### Eclipsing binaries in VSX without this period or type (7)
+### Eclipsing binaries in VSX without this period or type (6)
 
 | Star | P (d) | Min I (BJD_TDB) | Min I / Min II (mag) | Phase Min II | Type | VSX entry now | Files |
 |---|---|---|---|---|---|---|---|
 | TIC 165725811 | 10.470734(26) | 2460502.1717(15) | 0.241 / 0.0427 | 0.452 | EA | Gaia DR3 6161606438426049920: RS, no period | [TIC165725811](TIC165725811/) |
 | TIC 184940024 | 0.42798210(43) | 2460321.58038(26) | – | 0.498 | EW: | Gaia DR3 2085849050543848832: S, no period | [TIC184940024](TIC184940024/) |
-| TIC 415559924 | 3.0358417(25) | 2459535.86207(50) | 0.643 / 0.642 | 0.500 | EA | NSVS 9731467: EB, 1.517740 d (half) | [TIC415559924](TIC415559924/) |
 | TIC 247165505 | 1.2640052(42) | 2459605.7623(20) | 0.302 / 0.147 | 0.500 | EA | Gaia DR3 3165429861096208512: RS, no period | [TIC247165505](TIC247165505/) |
 | TIC 294191640 | 1.59391120(28) | 2459713.27135(17) | 0.0319 / 0.0055 | 0.501 | EA | Gaia DR3 5366582187778186112: VAR, no period | [TIC294191640](TIC294191640/) |
 | TIC 415641176 | 1.65629160(83) | 2459826.93890(18) | 0.0841 / 0.0102 | 0.502 | EA | ASAS J073126+2605.7: ROT, 0.7134 d; rotation 1.652 d | [TIC415641176](TIC415641176/) |
