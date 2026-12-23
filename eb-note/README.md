@@ -12,7 +12,15 @@ ORCID [0009-0004-6010-3869](https://orcid.org/0009-0004-6010-3869)). **Status: d
 - **TIC 100778380 removed.** It is not new: it is ASASSN-V J055343.32-320509.0 in the ASAS-SN catalogue of variable stars
   (type EA, 0.91733 d), though not in VSX.
 - **The Min I epochs of the eclipsing binaries below are a few minutes off** (up to 11 min, TIC 207012283): they refer
-  to the starting epoch of the search, not to the middle of the eclipse. The periods and depths are not affected.
+  to the starting epoch of the search, not to the middle of the eclipse. The periods are not affected.
+- **TIC 165725811:** the secondary eclipse is 0.128 mag deep, not 0.048, and the primary 0.270 mag. Our flattening had
+  removed part of these long eclipses. The other depths will be re-measured in the next version (mostly small changes).
+- **TIC 287318353** is already in two catalogues: Gao et al. 2025 (ApJS 276, 57; eclipsing, 0.166714 d) and Olmschenk et
+  al. 2024 (AJ 168, 83; at half that period).
+- **Rotation periods:** 20 of the 27 are already published, 18 of them in Gao et al. 2025 from TESS data and the others in the
+  ASAS-SN catalogue (Christy et al. 2023, MNRAS 519, 5271). They agree with ours. The next version credits each one.
+- **Daily aliases:** the VSX periods of TIC 97398789, 92877752, 450087679 and 92997988 are daily aliases of the TESS
+  periods; we had marked them as not seen in the TESS data.
 
 The KESTREL transit search of about 17,900 TESS K and M dwarfs finds many variable stars, which it rejects as
 planet candidates. These are the ones missing from the AAVSO International Variable Star Index (VSX), or listed
