@@ -36,9 +36,15 @@ Ephemerides are from the ExoFOP TOI table, downloaded 2026-11-24. Files for each
 O−C is per sector, relative to the ExoFOP prediction. "Residual" is the half peak-to-peak O−C after refitting a
 straight-line ephemeris to the per-sector times. "Report" is the amplitude given in the screening.
 
+**Sectors left out of the residuals (added 2026-12-24).** The whole-orbit scan takes the strongest dip, and in four
+sectors that dip is far from the others: S48 (102 h late) and S85 (30 h early, weak: Δχ² 18) for TOI-1287.01, S78 for
+TOI-6973.01 and S35 for TOI-2892.01. They were left out of the residuals below, which the first version of this page
+did not say. With them, the half ranges would be 69, 141 and 85 h. The same correction gives ±9.9 h for TOI-1287.01,
+where the first version had ±10–15 h.
+
 | TOI | What the light curves show | Residual | Report |
 |---|---|---|---|
-| 1287.01 | On time (within ±1.3 h) in S15–58 (2019–22). In S75–85 (2024–25) there is no dip at the predicted time: Δχ² 0–5, against 60–250 per sector before. A dip of the same depth is 17 h late in S75, and moves steadily to 30 h late by S84 (about 0.5 h per orbit). | ±10–15 h | 10.4 h |
+| 1287.01 | On time (within ±1.3 h) in S15–58 (2019–22). In S75–85 (2024–25) there is no dip at the predicted time: Δχ² 0–5, against 60–250 per sector before. A dip of the same depth is 17 h late in S75, and moves steadily to 30 h late by S84 (about 0.5 h per orbit). | ±9.9 h | 10.4 h |
 | 475.01 | On time in S5–6 and S32–33, then 32–36 h early in S87–108. | ±5.7 h | 6.1 h |
 | 6973.01 | On time in S17–58, then 14–15 h early in S84–85. | ±4.7 h | 4.9 h |
 | 2556.01 | Deep transits (Δχ² > 1,000 per sector). The ExoFOP period is about 0.020 d too long (P ≈ 7.9949 d), so the predicted times drift by days. After a linear refit the residuals are ±3.8 h, the largest in S34 (+5.1 h). | ±3.8 h | 4.4 h |
