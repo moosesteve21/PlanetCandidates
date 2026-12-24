@@ -104,5 +104,11 @@ table). Summary files in `extended/`: `robust_summary_maxoc24h.csv` (the 24 h li
 **In short:** the published amplitudes are reproduced, which supports both the screening and this check. Among the
 unpublished targets, TOI-2361.01's "TTV" is a period error. TOI-6293.01 needs more sectors.
 
+**Single bad points (checked 2026-12-24).** One flagged QLP point can spoil a transit time, because the default quality
+mask keeps it. The QLP sectors of TOI-475.01, 2892.01, 2202.01, 2525.01, 2525.02, 4504.01, 7026.01, 7125.01 and 7510.02 were timed
+again without points more than 5σ from their neighbours: no amplitude changes by more than 6%. With only the points that
+carry no quality flag at all (often a quarter to a third fewer), TOI-2525.02 goes from 1.25 to 1.74 h and the others
+change by less than 9%.
+
 One further unpublished candidate from the extended report is discussed only within the EXPLORE group and is not
 listed here.
