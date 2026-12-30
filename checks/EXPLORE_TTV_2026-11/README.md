@@ -93,7 +93,7 @@ table). Summary files in `extended/`: `robust_summary_maxoc24h.csv` (the 24 h li
 | 2202.01 | published | 1.5 h | 99 min | |
 | 4562.01 | published | 34 min | 42 min | 6 transits |
 | 7510.02 | confirmed | 38 min | 86 min | Only 3 sectors left after removing the other planets' dips |
-| 2361.01 | candidate | – | 5.5 h | **Period:** the transits fit P = 8.733152 d (rms 1.2 h), not ExoFOP's 8.71546 d or the report's 8.842 d; no clear TTV at that period ([details](extended/TOI2361_period.md)) |
+| 2361.01 | candidate | 2.1 h | 5.5 h | **Corrected 2026-12-30:** the period is P ≈ 8.733 d, not ExoFOP's 8.71546 d or the report's 8.842 d, but the transits do vary around it ([details](extended/TOI2361_period.md)). The first version said there was no clear TTV |
 | 6293.01 | candidate | 22 min | 2.4 h | Only 3 sectors kept; both S85 transits sit 11 h late against ExoFOP's ephemeris, which a 3-sector refit absorbs, so not settled |
 | 3850.01 | candidate | 53 min | 53 min | |
 | 7125.01 | candidate | 1.1 h | 62 min | 4 transits, all QLP |
@@ -102,7 +102,8 @@ table). Summary files in `extended/`: `robust_summary_maxoc24h.csv` (the 24 h li
 | 590.01 | EB | 11 min | 38 min | 3 sectors |
 
 **In short:** the published amplitudes are reproduced, which supports both the screening and this check. Among the
-unpublished targets, TOI-2361.01's "TTV" is a period error. TOI-6293.01 needs more sectors.
+unpublished targets, TOI-2361.01 has a wrong catalogue period, but its transit times also vary by about ±2 h around the right one
+(corrected 2026-12-30; the first version called the "TTV" a period error). TOI-6293.01 needs more sectors.
 
 **Single bad points (checked 2026-12-24).** One flagged QLP point can spoil a transit time, because the default quality
 mask keeps it. The QLP sectors of TOI-475.01, 2892.01, 2202.01, 2525.01, 2525.02, 4504.01, 7026.01, 7125.01 and 7510.02 were timed

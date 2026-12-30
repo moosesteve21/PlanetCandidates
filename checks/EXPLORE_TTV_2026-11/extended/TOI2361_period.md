@@ -1,5 +1,14 @@
 # TOI-2361.01: period
 
+**Corrected 2026-12-30.** The first version of this page (below) said that no TTV was evident. That was wrong. The period result
+stands, but the transit times do vary around that period by about ±2 h. Within each sector the times drift steadily, by about
+20-40 min per orbit, later in some sectors and earlier in others, while single times are good to 1-4 min. So the 1.2 h scatter is
+not timing noise. The times below, a new measurement with a different program, and the times of AutoTTV (Shporer & Drori 2026,
+doi:10.3847/1538-4365/aec1e2), which lists this TOI as a TTV candidate, agree to within 8 min. All of them come from TESS data, and
+the cause of the variation isn't known.
+
+## First version (2026-11-25)
+
 The 12 transits (S10, S37, S63, S90, S101; all 11.6-12.8 ppt, strong detections) fit P = 8.733152 d,
 T0 = 1577.76429 BTJD, with residuals within +-2.2 h (rms 1.2 h). Two transits in the same sector already differ
 by up to ~1.5 h, so the timing noise is about that size and no TTV is evident.
