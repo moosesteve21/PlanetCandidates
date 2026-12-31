@@ -4,8 +4,13 @@
 stands, but the transit times do vary around that period by about ±2 h. Within each sector the times drift steadily, by about
 20-40 min per orbit, later in some sectors and earlier in others, while single times are good to 1-4 min. So the 1.2 h scatter is
 not timing noise. The times below, a new measurement with a different program, and the times of AutoTTV (Shporer & Drori 2026,
-doi:10.3847/1538-4365/aec1e2), which lists this TOI as a TTV candidate, agree to within 8 min. All of them come from TESS data, and
-the cause of the variation isn't known.
+doi:10.3847/1538-4365/aec1e2), which lists this TOI as a TTV candidate, agree to within 8 min. All of them come from TESS data.
+
+**Already studied (added 2026-12-31).** Others have studied this system before. A 2025 poster by S. Stefanov, T. Trifonov, R. Brahm,
+S. Vanaverbeke, M. Jones, A. Jordán, T. Henning, D. Stoeva and V. Bozhilov ([doi:10.13140/RG.2.2.32234.17608](https://doi.org/10.13140/RG.2.2.32234.17608))
+is titled "TOI-2361 - a three planet system consisting of a warm Jovian pair inducing strong TTVs, and a long-period Super-Jupiter".
+Only its title and authors were seen for this page. A paper led by S. Stefanov has been submitted to the Astronomical Journal
+(S. Vanaverbeke, private communication, 2026-12-31). An earlier version of this page said that the cause wasn't known.
 
 ## First version (2026-11-25)
 
