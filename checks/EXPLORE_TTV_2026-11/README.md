@@ -95,7 +95,7 @@ table). Summary files in `extended/`: `robust_summary_maxoc24h.csv` (the 24 h li
 | 7510.02 | confirmed | 38 min | 86 min | Only 3 sectors left after removing the other planets' dips |
 | 2361.01 | candidate | 2.1 h | 5.5 h | **Corrected 2026-12-30:** the period is P ≈ 8.733 d, not ExoFOP's 8.71546 d or the report's 8.842 d, but the transits do vary around it ([details](extended/TOI2361_period.md)). The first version said there was no clear TTV. A 2025 poster by Stefanov et al. ([doi](https://doi.org/10.13140/RG.2.2.32234.17608)) attributes the TTVs to a pair of warm giant planets; a paper has been submitted |
 | 6293.01 | candidate | 22 min | 2.4 h | Only 3 sectors kept; both S85 transits sit 11 h late against ExoFOP's ephemeris, which a 3-sector refit absorbs, so not settled |
-| 3850.01 | candidate | 53 min | 53 min | |
+| 3850.01 | published | 53 min | 53 min | **Corrected 2026-12-31** (listed as a candidate before): two warm planets near a 2:1 resonance, TTVs of about 1 h over 513 d (Collins et al. 2026, [arXiv:2608.11328](https://arxiv.org/abs/2608.11328)) |
 | 7125.01 | candidate | 1.1 h | 62 min | 4 transits, all QLP |
 | 7026.01 | candidate | 38 min | 42 min | |
 | 4053.01 | FP (NEB) | 37 min | 67 min | |
